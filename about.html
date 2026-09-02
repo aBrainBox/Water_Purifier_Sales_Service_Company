@@ -122,7 +122,7 @@
   </header>
 
   <!-- About Content -->
-  <main class="py-5" style="margin-top: var(--header-height);">
+  <main style="margin-top: var(--header-height);">
 
     <!-- About Page Hero -->
     <section class="hero-page-header text-center" style="background-image: url('assets/images/hero-about-bg.jpg');">
@@ -134,9 +134,22 @@
           single customer service center dedicated to solving domestic hard-water purification challenges. Today, we
           stand as a premier home appliances brand with services spanning thousands of satisfied clients, delivering
           clean water for residential networks, businesses, and clinics.</p>
-        <p class="body-lead text-light max-w-600 mx-auto mt-3">We strictly service water purifiers to the highest
-          standards, introducing a custom customer portal to let users schedule filter replacements and check their AMC
-          contract status effortlessly.</p>
+
+        <!-- Feature Cards / Tags -->
+        <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+          <div class="px-3 py-2 rounded-3 text-white border border-white border-opacity-20 d-flex align-items-center gap-2" style="background: rgba(255,255,255,0.08); backdrop-filter: blur(8px);">
+            <i data-lucide="shield-check" class="text-emerald w-4 h-4"></i>
+            <span class="fs-8 fw-semibold">15+ Years Excellence</span>
+          </div>
+          <div class="px-3 py-2 rounded-3 text-white border border-white border-opacity-20 d-flex align-items-center gap-2" style="background: rgba(255,255,255,0.08); backdrop-filter: blur(8px);">
+            <i data-lucide="droplet" class="text-info w-4 h-4"></i>
+            <span class="fs-8 fw-semibold">99.8% Purity Standard</span>
+          </div>
+          <div class="px-3 py-2 rounded-3 text-white border border-white border-opacity-20 d-flex align-items-center gap-2" style="background: rgba(255,255,255,0.08); backdrop-filter: blur(8px);">
+            <i data-lucide="users" class="text-success w-4 h-4"></i>
+            <span class="fs-8 fw-semibold">9,500+ Happy Families</span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -263,8 +276,8 @@
           <!-- Image 1 -->
           <div class="col-md-4">
             <div class="card border-0 shadow-sm rounded-4 h-100 overflow-hidden">
-              <div class="overflow-hidden">
-                <img src="assets/images/about_lab_1.jpg" alt="Advanced water testing lab" class="card-img-top w-100" style="height: 220px; object-fit: cover; transition: transform 0.4s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+              <div class="overflow-hidden card-img-container height-md">
+                <img src="assets/images/about_lab_1.jpg" alt="Advanced water testing lab" class="card-img-top card-img-fit">
               </div>
               <div class="card-body p-4 position-relative z-1 bg-white">
                 <h3 class="h5 mb-2 fw-bold">Rigorous Quality Testing</h3>
@@ -276,8 +289,8 @@
           <!-- Image 2 -->
           <div class="col-md-4">
             <div class="card border-0 shadow-sm rounded-4 h-100 overflow-hidden">
-              <div class="overflow-hidden">
-                <img src="assets/images/about_lab_2.jpg" alt="Smart purifier with digital network" class="card-img-top w-100" style="height: 220px; object-fit: cover; transition: transform 0.4s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+              <div class="overflow-hidden card-img-container height-md">
+                <img src="assets/images/about_lab_2.jpg" alt="Smart purifier with digital network" class="card-img-top card-img-fit">
               </div>
               <div class="card-body p-4 position-relative z-1 bg-white">
                 <h3 class="h5 mb-2 fw-bold">Smart IoT Integration</h3>
@@ -289,8 +302,8 @@
           <!-- Image 3 -->
           <div class="col-md-4">
             <div class="card border-0 shadow-sm rounded-4 h-100 overflow-hidden">
-              <div class="overflow-hidden">
-                <img src="assets/images/about_lab_3.jpg" alt="Eco-friendly manufacturing facility" class="card-img-top w-100" style="height: 220px; object-fit: cover; transition: transform 0.4s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+              <div class="overflow-hidden card-img-container height-md">
+                <img src="assets/images/about_lab_3.jpg" alt="Eco-friendly manufacturing facility" class="card-img-top card-img-fit">
               </div>
               <div class="card-body p-4 position-relative z-1 bg-white">
                 <h3 class="h5 mb-2 fw-bold">Sustainable Manufacturing</h3>

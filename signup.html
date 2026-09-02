@@ -38,19 +38,19 @@
   </div>
 
   <!-- Sign Up Section -->
-  <main class="d-flex align-items-center justify-content-center min-vh-100 py-5">
+  <main class="d-flex align-items-center justify-content-center min-vh-100 py-5 position-relative">
+    <!-- Floating Top Controls for Theme & RTL -->
+    <div class="auth-controls-container d-flex gap-2">
+      <button id="dir-toggle" class="toggle-btn" aria-label="Toggle language direction">RTL</button>
+      <button id="theme-toggle" class="toggle-btn" aria-label="Toggle dark mode">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+    </div>
+
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-12 d-flex justify-content-center">
-          <!-- Floating Top Controls for Theme & RTL -->
-          <div class="auth-controls-container d-flex gap-2">
-            <button id="dir-toggle" class="toggle-btn" aria-label="Toggle language direction">RTL</button>
-            <button id="theme-toggle" class="toggle-btn" aria-label="Toggle dark mode">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-            </button>
-          </div>
-
-          <div class="border bg-white p-5 shadow-lg text-start rounded-3 position-relative overflow-hidden auth-card mt-3 mt-sm-0">
+          <div class="border bg-white p-5 shadow-lg text-start rounded-3 position-relative overflow-hidden auth-card">
 
             <div class="text-center mb-4">
               <a href="index.html"
